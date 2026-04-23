@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Events{% endblock %}
+{% block content %}
+<section class="page-header">
+    <h2>Upcoming Events</h2>
+</section>
+
+<section class="events-grid">
+    {% for event in events %}
+    <article class="event-card">
+        <figure>
+            <img src="{{ event.image }}" alt="{{ event.name }}">
+        </figure>
+        <div class="card-body">
+            <h3>{{ event.name }}</h3>
+            <p>📅 {{ event.date }} &nbsp; ⏰ {{ event.time }}</p>
+            <p>📍 {{ event.venue }}</p>
+            <p>{{ event.description }}</p>
+            <p class="rsvp-count">✅ {{ event.rsvp }} registered</p>
+            <a href="/register?event_id={{ event.id }}" class="btn-primary">Register</a>
+        </div>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

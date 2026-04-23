@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}EventHub - Home{% endblock %}
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to <span>EventHub</span></h1>
+        <p>Discover, register, and manage exciting events all in one place.</p>
+        <a href="/events" class="btn-primary">Browse Events</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature-card">🗓️<h3>Browse Events</h3><p>Explore upcoming events across categories.</p></div>
+    <div class="feature-card">📝<h3>Easy Registration</h3><p>Register for any event in seconds.</p></div>
+    <div class="feature-card">🔧<h3>Admin Panel</h3><p>Manage events with full CRUD control.</p></div>
+</section>
+{% endblock %}
